@@ -63,8 +63,8 @@ pip install biopython numpy scipy matplotlib customtkinter pyahocorasick pillow 
 ### Çalıştırma
 
 ```bash
-git clone https://github.com/KULLANICI-ADIN/Genomik_Tekrar_Analizat-r-.git
-cd Genomik_Tekrar_Analizat-r-
+git clone https://github.com/EnesTahaTorun/Genomik_Fasta_Okuyucu_IU.git
+cd Genomik_Fasta_Okuyucu_IU
 python main.py
 ```
 
