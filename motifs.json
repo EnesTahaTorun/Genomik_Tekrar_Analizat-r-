@@ -1,0 +1,204 @@
+{
+    "_metadata": {
+        "version": "2.0",
+        "description": "Genomik tekrar motifleri - kapsamlı veritabanı",
+        "categories": ["SINE", "LINE", "LTR", "DNA_TE", "Satellite", "rRNA", "tRNA", "Telomere", "Centromere", "Promoter", "CpG", "CRISPR"],
+        "total_motifs": 162
+    },
+
+    "_comment_SINE": "=== SINE - Short Interspersed Nuclear Elements ===",
+
+    "Alu-Sx_consensus":      "GGCCGGGCGCGGTGGCTCACGCCTGTAATCCCAGCACTTTGGGAGGCCGAG",
+    "Alu-Sp_consensus":      "GGCCGGGCGCGGTGGCTCACGCCTATAATCCCAGCACTTTGGGAGGCCGAG",
+    "Alu-Sq_consensus":      "GGCCGGGCGCAGTGGCTCACGCCTGTAATCCCAGCACTTTGGGAGGCCGAG",
+    "Alu-Sc_consensus":      "GGCCGGGCGCGGTGGCTCACGCCTGTAATCCCAGCACTTCGGGAGGCCGAG",
+    "Alu-Y_consensus":       "GGCCGGGCGCGGTGGCTCACGCCTGTAATCCCAGCACTTTGGGAGGCCGAG",
+    "Alu-Yb8":               "GGCCGGGCGCGGTGGCTCACGCCTGTAATCCCAGCACTTTGGGAGGCC",
+    "Alu-Ya5":               "GGCCGGGCGCGGTGGCTCACGCCTGTAATCCCAGCACT",
+    "Alu-J_consensus":       "GGCCGGGCATGGTGGCTCATGCCTGTAATCCCAGCACTT",
+    "Alu_LeftMonomer":       "GGCCGGGCGCGGTGGCTCACG",
+    "Alu_RightMonomer":      "CTGGGCGACAGAGCGAGACTCC",
+    "Alu_AluI_site":         "AGCT",
+
+    "FLAM_consensus":        "GCCCTGGAGTAGCTGGGATTACAGGCATG",
+    "FRAM_consensus":        "ACAGCAAAACCCCATCTCTAC",
+    "BC200_RNA":             "GGCCGGGCGCGGTGGCTCACGCCTGTAATCCCAGCT",
+
+    "MIR_consensus":         "ACAGTATAGCATAGTTTTTAACAAAATTTGTGAAGTTTACATTGTGTAAACA",
+    "MIR3_consensus":        "AGTGAGCCACCGCGCCCGGCCGGCGTGTGGGGGGTGGGGGCAGTGTAGT",
+    "MIRb_consensus":        "GGGCAGTGGCTCACACCTGTAATCCCAGCACTTTGGG",
+
+    "_comment_LINE": "=== LINE - Long Interspersed Nuclear Elements ===",
+
+    "LINE-1_5UTR":           "TTTTGTTGTTGTTGAGATGGAGTCTCGCTCTGTCACCCAGGCTGGAGTGC",
+    "LINE-1_5UTR_v2":        "GGGGAGGCCGAGGCAGGAGGATCACGAGGTCAGGAGATCG",
+    "LINE-1_ORF1":           "ATGGGGAAAAAACAAAACAAAACAAACAAAAAACCC",
+    "LINE-1_ORF2_RT":        "CCAATGGCCAACATGGTGAAACCCCGTCTCTACTAAA",
+    "LINE-1_ORF2_EN":        "AGGGTGCAGTAGCAATTGGCAGAGCTGGCAGAATGAA",
+    "LINE-1_3UTR":           "GAATGGGAGCAGTGGGGAAACATCAGAATAAGCAGTAA",
+    "LINE-1_PolyA":          "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "L1Hs_consensus":        "GGGGAAATGGTGCAGGCATGGTGGGCAGGTGTAGGAA",
+    "L1PA2_consensus":       "GGGAAATGGGGAGGGCAATGGGAGAGAGAATAGCATG",
+    "L1PA3_consensus":       "GGGGCAGTGGTGGGCATGGGGAATGCAATGGGGAGAG",
+
+    "LINE-2_consensus":      "GGCCAAAATAAAAATGGTAAAATAGGCAGGAAACGAGGCAGGGGTGCT",
+    "LINE-2_5UTR":           "GGGCCAAGGGAAAGCAGCAGCTGGGGAAGGCAGGCATGT",
+    "L2A_consensus":         "AGGCAGAATGAATAATTAAAGAACATCATTGAGAATAGTC",
+    "CR1_consensus":         "AGGAGAATGTGCAATAGTTGGCAATGGCAATGAGTGTGGT",
+
+    "_comment_LTR": "=== LTR - Long Terminal Repeats / Endogenous Retroviruses ===",
+
+    "LTR_HERV-K_LTR5":       "TGTGGGGAAAAGCAAGAGAGATCAGATTGTTACTGTGTCT",
+    "LTR_HERV-K_LTR3":       "AGCTAACATAACCAATAATCCCAGTTGCAGAAATCATAGT",
+    "LTR_HERV-H":            "TGTGGGGAAAAGCAAGAGAGATCAGATTGTGACTG",
+    "LTR_HERV-W":            "TGTGGGGAAAAGCAAGAGAAATCAGATTGTGACTG",
+    "LTR_ERVL":              "TGTGGAATGTGTGTCAGTTAGGGTGTGGAAAGTCC",
+    "LTR_ERVL-MaLR":         "TGTGGTGAGCATGCAGTGTGCAGCAGCAGAACAAA",
+    "LTR_THE1A":             "GCACAAATCCCACATGCAAATGCCCTGCACTAATA",
+    "LTR_THE1B":             "GCACAAATCCCACATACAAATGCCCTGCACTAATA",
+    "LTR_THE1C":             "GCACAAATCCCACATGCAAATGCCCTGCACTAA",
+    "LTR_THE1D":             "GCACAAATCCCACAAACAAATGCCCTGCACTAATAAA",
+    "LTR_MLT1A0":            "TGTGGCAGAACTGGAGCCATGCATAACATTGGGAAA",
+    "LTR_MER41":             "TGTGGGGGTAATGGCAGGGAACAGGAACAGGGAACAA",
+    "LTR_MER1":              "TGTGGGAATGTGGTAGCATCTGCAATGCATCAATA",
+    "LTR_MSTA":              "GCACAAATCCCACATGCAAATGCCCAGCACAAATAAGT",
+    "PrimerBindingSite":     "TGGCGCCCAACGTGGGGCT",
+
+    "_comment_DNA_TE": "=== DNA Transposons ===",
+
+    "DNA_Charlie1_TIR":      "CAGCTGGTCAAGGCAGGGATCGAAACCCAGCAATGGT",
+    "DNA_Charlie2":          "CAGCTGCTCAAGGCAGGGATCGAAACCAGCAACATGT",
+    "DNA_TcMar-Tigger":      "ACAGTGTAGTCACAGTAGTAGCAGTAGTAGCATGCAA",
+    "DNA_TcMar-Mariner":     "ACAGTGGTAGTCACAGTGGTGCATGGCAGTGGCAGTG",
+    "DNA_hAT-Charlie":       "CAGCTGGCCAAGGCATGGGTCGAAACCCATCAATGT",
+    "DNA_hAT-Tip100":        "CAGGCTGGAGCATCAGTGTAATCATCAGCATCATCAT",
+    "DNA_hAT-Blackjack":     "CAGGCATGGTAGGGGCATGGGGCATGGTAATCAGCAT",
+    "DNA_PiggyBac":          "TTAACCCTAGAAAGATAATCATATTGTGACGTACGTT",
+    "DNA_MER1_TIR":          "TGTGGGGAATGTGGAATCATCAGCAATCAGCATGCAA",
+    "DNA_MER2_TIR":          "ACAGGCATGGCATAGCAATAATCAGCAATCATCAGCAA",
+    "DNA_Helitron":          "TCAATCAATCAATCAATCAATCAATCAATCAATCA",
+
+    "_comment_Satellite": "=== Satellite DNA ===",
+
+    "AlphoidA_171bp":        "GAATCTGCAAGTGGATATTTGGAGCTCTGAAATGCTAGCAACATCATTGT",
+    "AlphoidB":              "AAACAGGAAACAACTGTGGAGTAACTGCATGTGTAGGT",
+    "Alpha_satellite":       "GAATCAACCCGAGTGCAATCGAATGGAATCATCATCGAATGGAATC",
+    "Beta_satellite":        "GAATGGAGTAATGGAGTAATGGAGTAATGGAGTAATGG",
+    "Satellite_ALR":         "AATTTCTGATAATTTCTGATAATTTCTGATAATTTCTG",
+    "Satellite_ACRO1":       "TGGAAACACCAAATGCTCTTCTGAAATCAGTAAATCAA",
+    "Satellite_HSAT2":       "CATTCGATTCCATTCGATTCCATTCGATTCCATTC",
+    "Satellite_HSAT3":       "GGAATGGAATGGAATGGAATGGAATGGAATGGAATG",
+    "Satellite_GA":          "GAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGA",
+    "Satellite_TA":          "TATATATATATATATATATATATATATATATATATATA",
+    "Satellite_TTC":         "TTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTC",
+
+    "_comment_Telomere": "=== Telomerik ve Subtelomerik ===",
+
+    "Telomere_TTAGGG":       "TTAGGGTTAGGGTTAGGGTTAGGGTTAGGGTTAGGG",
+    "Telomere_RC":           "CCCTAACCCTAACCCTAACCCTAACCCTAA",
+    "Subtelomere_TAR1":      "TGAGGTGAGGTGAGGTGAGGTGAGGTGAGG",
+    "Subtelomere_TJ":        "GTAGGGGTAGGGGTAGGGGTAGGGGTAGGGGTAGGG",
+
+    "_comment_Centromere": "=== Centromer ve CENP-B ===",
+
+    "CENP-B_box":            "TTCGTTGGAAACGGGA",
+    "Centromere_AlphaCons":  "GAATCTGCAAGTGGATATTTGGACCTCTTTGAGGCCT",
+
+    "_comment_rRNA": "=== Ribozomal RNA bölgeleri ===",
+
+    "rDNA_18S_5p":           "TACCTGGTTGATCCTGCCAGTAGCATATGCTTGTC",
+    "rDNA_18S_3p":           "TAATGATCCTTCCGCAGGTTCACCTACGGAAACCT",
+    "rDNA_28S_5p":           "CGACTCTTAGCGGTGGATCACTCGGCTCGTGCGT",
+    "rDNA_5_8S":             "AACTTTCAACAACGGATCTCTTGGTTCTCGCATCG",
+    "rDNA_ITS1":             "GTCGATGAAGAACGCAGCAAATGCGATAAGTAA",
+    "rDNA_ITS2":             "GAGCATATTAGTAAGCGCGAGTCATCAGCTCGCG",
+    "rDNA_5S":               "GTCTACGGCCATACCACCCTGAACGCGCCCGATCT",
+
+    "_comment_tRNA": "=== tRNA ve türevleri ===",
+
+    "tRNA_ProTGG":            "GCTCGTGTAGCTCAGTGGTAGAGCATTGGACTGTGGATC",
+    "tRNA_GlyGCC":            "GCATTGGTGGTTCAGTGGTAGAATTCTCGCCTGCC",
+    "tRNA_LeuCAA":            "GTCAGGATGGCCGAGTGGTCTAAGGCGCCAGACTC",
+    "tRNA_HisGTG":            "GCCGTGATCGTATAGTGGTTAGTACTCTGCGTTGTG",
+
+    "_comment_Promoter": "=== Promoter elementleri ve TF binding sites ===",
+
+    "TATA_box":              "TATAAA",
+    "TATA_box_var":          "TATATA",
+    "CAAT_box":              "CCAAT",
+    "GC_box":                "GGGCGG",
+    "CpG_island_core":       "CGCGCGCG",
+
+    "Sp1_binding":           "GGGGCGGGG",
+    "AP1_binding":           "TGACTCA",
+    "AP2_binding":           "GCCNNNGGC",
+    "NF-kB_binding":         "GGGACTTTCC",
+    "CREB_binding":          "TGACGTCA",
+    "p53_binding":           "RRRCWWGYYY",
+    "ETS_binding":           "GGAA",
+    "MEF2_binding":          "CTAWAAATAG",
+    "GATA_binding":          "WGATAR",
+    "OCT_binding":           "ATGCAAAT",
+
+    "Initiator_INR":         "YYANWYY",
+    "DPE_element":           "RGWYV",
+    "BRE_element":           "SSRCGCC",
+
+    "_comment_CRISPR": "=== CRISPR Repeat Bölgeleri ===",
+
+    "CRISPR_E.coli_DR":      "CGGTTTATCCCCGCTGGCGCGGGGAACAC",
+    "CRISPR_TypeI_DR":       "GTGTTCCCCGCGCCAGCGGGGATAAACCG",
+    "CRISPR_TypeII_DR":      "GTTTTAGAGCTATGCTGTTTTGAATGGTCCCAAAAC",
+    "PAM_NGG_Cas9":          "NGG",
+
+    "_comment_Special": "=== Özel diziler ve motifler ===",
+
+    "Kozak_consensus":       "GCCRCCATGG",
+    "Shine_Dalgarno":        "AGGAGG",
+    "PolyA_signal":          "AATAAA",
+    "PolyA_signal_alt":      "ATTAAA",
+    "Splice_donor_5p":       "GTAAGT",
+    "Splice_acceptor_3p":    "YAGG",
+    "Branch_point":          "CTRAY",
+
+    "FragileX_CGG":          "CGGCGGCGGCGGCGGCGGCGGCGGCGGCGG",
+    "Huntington_CAG":        "CAGCAGCAGCAGCAGCAGCAGCAGCAGCAG",
+    "Friedreich_GAA":        "GAAGAAGAAGAAGAAGAAGAAGAAGAAGAA",
+    "Myotonic_CTG":          "CTGCTGCTGCTGCTGCTGCTGCTGCTGCTG",
+    "SCA1_CAG":              "CAGCAGCAGCAGCAGCAGCAGCAGCAGCAG",
+    "C9orf72_GGGGCC":        "GGGGCCGGGGCCGGGGCCGGGGCCGGGGCC",
+
+    "_comment_Mobile": "=== Mobile element terminal repeats ===",
+
+    "L1_Target_Site":        "TTAAAA",
+    "Alu_Target_Site":       "TTAAAA",
+    "SINE_PolyA_tail":       "AAAAAAAAAAAAAAA",
+    "LINE_PolyA_tail":       "AAAAAAAAAAAAAAAAAAAA",
+
+    "_comment_Origin": "=== Replication origins ve diğer ===",
+
+    "OriC_E.coli":           "GATCTNTTNTTTT",
+    "ARS_consensus":         "WTTTAYRTTTW",
+
+    "_comment_Repeat_Endonuclease": "=== Endonükleaz tanıma bölgeleri (palindromik) ===",
+
+    "EcoRI_site":            "GAATTC",
+    "HindIII_site":          "AAGCTT",
+    "BamHI_site":            "GGATCC",
+    "PstI_site":             "CTGCAG",
+    "SalI_site":             "GTCGAC",
+    "XhoI_site":             "CTCGAG",
+    "NotI_site":             "GCGGCCGC",
+    "SfiI_site":             "GGCCNNNNNGGCC",
+
+    "_comment_Disease": "=== Hastalık ile ilişkili tekrar bölgeleri ===",
+
+    "DM1_CTG_5UTR":          "CTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTG",
+    "DM2_CCTG":              "CCTGCCTGCCTGCCTGCCTGCCTGCCTGCCTG",
+    "FXTAS_CGG":             "CGGCGGCGGCGGCGGCGGCGGCGGCGGCGG",
+    "EPM1_CCCCGCCCCGCG":     "CCCCGCCCCGCGCCCCGCCCCGCGCCCCGCCCCGCG",
+    "SCA8_CTG":              "CTGCTGCTGCTGCTGCTGCTGCTGCTG",
+    "SCA10_ATTCT":           "ATTCTATTCTATTCTATTCTATTCTATTCT",
+    "SCA12_CAG":             "CAGCAGCAGCAGCAGCAGCAGCAGCAG",
+    "DRPLA_CAG":             "CAGCAGCAGCAGCAGCAGCAGCAGCAGCAG"
+}

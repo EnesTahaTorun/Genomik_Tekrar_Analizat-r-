@@ -1,0 +1,23 @@
+# Genomik Tekrar Analizörü — Python Bağımlılıkları
+# Kurulum: pip install -r requirements.txt
+
+# Temel biyoinformatik
+biopython>=1.79
+
+# Sayısal hesaplama
+numpy>=1.21.0
+
+# İstatistiksel analiz
+scipy>=1.7.0
+
+# Görselleştirme
+matplotlib>=3.5.0
+
+# Modern GUI
+customtkinter>=5.2.0
+
+# Aho-Corasick hızlı string arama (opsiyonel, yoksa regex kullanılır)
+pyahocorasick>=1.4.0
+
+# Dosya yönetimi için (isteğe bağlı)
+pillow>=9.0.0

@@ -1,0 +1,53 @@
+# ─── Python ─────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ─── Virtual Environments ───────────────────────
+venv/
+env/
+.venv/
+ENV/
+.conda/
+
+# ─── IDE / Editör ───────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ─── Çıktı dosyaları ────────────────────────────
+*.pdf
+output/
+outputs/
+*.log
+*.csv
+exports/
+
+# ─── Veri dosyaları (büyük FASTA'lar repo'ya gitmesin) ─────
+*.fasta
+*.fa
+*.fna
+*.ffn
+*.faa
+sequences/
+data/
+samples/
+
+# ─── Test çıktıları ─────────────────────────────
+test_results/
+*.tmp
+*.bak
+
+# ─── İSTİSNALAR (bunlar GİTSİN!) ────────────────
+!motifs.json
+!README.md
+!example_*.fasta
